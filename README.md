@@ -17,7 +17,7 @@ También puedes verlo en línea con **GitHub Pages** (Settings → Pages → ram
 - 🫁 **Neumonías** — ✅ listo (4 tipos: bronco, intersticial, embólica, granulomatosa)
 - 🫄 **Gastritis y gastropatía** — ✅ listo
 - 💩 **Mecanismos de la diarrea** — ✅ listo (5 mecanismos)
-- 🩹 **Tegumentario (piel)** — ✅ listo (glosario micro + macro primarias/secundarias + patrones)
+- 🩹 **Tegumentario (piel)** — ✅ listo (glosario micro + macro + enfermedades por categoría: congénitas, pigmentación, físicas, inmunomediadas, autoinmunes, infecciosas, endocrinas)
 - 🩸 **Renal (IRA / IRC / Uremia)** — ✅ listo
 
 ## Cómo usarlo
