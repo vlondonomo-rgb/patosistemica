@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal de Lesiones · Patología Veterinaria</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menuToggle" class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+  <h1>🩺 Portal de Lesiones <span>Macro &amp; Micro</span></h1>
+  <div class="search-wrap">
+    <input id="search" type="search" placeholder="Buscar lesión, órgano, agente…" autocomplete="off">
+  </div>
+</header>
+
+<div class="layout">
+  <!-- MENÚ LATERAL -->
+  <nav id="sidebar" class="sidebar">
+    <p class="nav-title">Temas del parcial</p>
+    <a href="#cardiaco" class="nav-link">❤️ Insuficiencias cardíacas</a>
+    <a href="#neumonias" class="nav-link">🫁 Neumonías</a>
+    <a href="#gastritis" class="nav-link">🫄 Gastritis</a>
+    <a href="#diarrea" class="nav-link">💩 Mecanismos de la diarrea</a>
+    <a href="#tegumentario" class="nav-link">🩹 Tegumentario (piel)</a>
+    <a href="#renal" class="nav-link">🩸 Renal (IRA / IRC)</a>
+    <p class="nav-foot">Fuente: clases + Zachary. Uso de estudio.</p>
+  </nav>
+
+  <!-- CONTENIDO -->
+  <main class="content">
+
+    <!-- ============ CARDIACO ============ -->
+    <section id="cardiaco" class="topic">
+      <h2 class="topic-title">❤️ Insuficiencias cardíacas (ICCI / ICCD)</h2>
+      <p class="topic-key"><strong>Regla de oro:</strong> el lado que falla <strong>estanca la sangre por detrás de él</strong>. <strong>Izquierda → ahoga el PULMÓN</strong> (edema pulmonar). <strong>Derecha → hincha el CUERPO</strong> (hígado en nuez moscada + ascitis).</p>
+
+      <h3 class="block-title">Tabla comparativa rápida</h3>
+      <div class="table-scroll">
+      <table class="cmp">
+        <thead>
+          <tr><th>Característica</th><th>ICC Izquierda (ICCI)</th><th>ICC Derecha (ICCD)</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-k><strong>Causas principales</strong></td>
+            <td>Daño miocárdico, valvulopatías mitral/aórtica (endocardiosis, endocarditis), defectos congénitos, hipertensión sistémica</td>
+            <td>Consecuencia de la <strong>ICCI</strong> (lo más común), enfermedad pulmonar primaria (<em>Cor pulmonale</em>), estenosis pulmonar, <em>Dirofilaria immitis</em></td>
+          </tr>
+          <tr>
+            <td data-k><strong>Órgano diana</strong></td>
+            <td><strong>Pulmón</strong> (congestión retrógrada en venas pulmonares y capilares alveolares)</td>
+            <td><strong>Vísceras abdominales (hígado)</strong> y circulación sistémica/portal</td>
+          </tr>
+          <tr>
+            <td data-k><strong>Macro clave</strong></td>
+            <td>Edema y congestión pulmonar severa; <strong>espuma rojiza</strong> en tráquea/bronquios; hipertrofia/dilatación del corazón izquierdo</td>
+            <td><strong>Hígado en nuez moscada</strong> (moteado rojo-amarillo), ascitis, edema subcutáneo declive, ingurgitación yugular</td>
+          </tr>
+          <tr>
+            <td data-k><strong>Micro / celularidad</strong></td>
+            <td>Capilares alveolares ingurgitados, líquido rosado intraalveolar, fibrosis de tabiques y <strong>células de la IC</strong> (macrófagos con hemosiderina)</td>
+            <td>Congestión de sinusoides y vena central, atrofia/necrosis de hepatocitos <strong>centrolobulillares</strong> y fibrosis ("cirrosis cardíaca")</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h3 class="block-title">Detalle por tipo</h3>
+
+      <article class="card">
+        <h4>Insuficiencia Cardíaca Izquierda (ICCI) <span class="pill pill-mono">Células de la IC (hemosiderina)</span></h4>
+        <p class="diff">🔎 <strong>Cómo diferenciarla:</strong> el ventrículo izquierdo no bombea bien hacia la aorta → la sangre se estanca <strong>hacia atrás en el pulmón</strong>. Signo dominante: <strong>disnea</strong> por edema pulmonar cardiogénico. (Además, la hipoperfusión activa el eje renina-angiotensina-aldosterona → retiene Na⁺/agua y agrava la sobrecarga.)</p>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro</h5>
+            <ul>
+              <li><strong>Corazón:</strong> hipertrofia <strong>concéntrica</strong> (sobrecarga de presión: estenosis aórtica/hipertensión) o dilatación/hipertrofia <strong>excéntrica</strong> (sobrecarga de volumen: insuf. mitral/endocardiosis) de aurícula y ventrículo izquierdos. Placas de <strong>fibrosis subendocárdica</strong> auricular por el chorro de regurgitación.</li>
+              <li><strong>Pulmón:</strong> pesado, húmedo, rojo oscuro (congestivo), no colapsa del todo; al corte rezuma líquido espumoso.</li>
+              <li><strong>Tráquea/bronquios:</strong> <strong>espuma blanca o rosada/sanguinolenta</strong> en la luz.</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Micro</h5>
+            <ul>
+              <li><strong>Capilares alveolares</strong> distendidos y repletos de eritrocitos (congestión).</li>
+              <li><strong>Luz alveolar</strong> llena de material eosinofílico homogéneo pálido (trasudado rico en proteínas) + burbujas de aire y microhemorragias.</li>
+              <li>Clave: <strong>"células de insuficiencia cardíaca"</strong> (siderófagos) = macrófagos alveolares cargados de <strong>hemosiderina</strong> (pigmento pardo-dorado) tras fagocitar eritrocitos.</li>
+              <li>Crónico: engrosamiento (hipertrofia + fibrosis) de tabiques = <strong>"induración parda"</strong> del pulmón.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h4>Insuficiencia Cardíaca Derecha (ICCD) <span class="pill pill-neu">Kupffer + fibroblastos</span></h4>
+        <p class="diff">🔎 <strong>Cómo diferenciarla:</strong> el ventrículo derecho no bombea hacia el pulmón → la sangre se estanca <strong>en el cuerpo</strong> (venas cavas, hígado, cavidades). Casi siempre secundaria a <strong>ICCI</strong>; primaria = <em>Cor pulmonale</em>, <em>Dirofilaria</em>, estenosis pulmonar. <strong>Sin edema pulmonar primario.</strong></p>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro</h5>
+            <ul>
+              <li><strong>Corazón:</strong> dilatación e hipertrofia del ventrículo y aurícula derechos → pierde la forma cónica, se ve <strong>redondeado/globoso</strong>.</li>
+              <li><strong>Hígado en "nuez moscada":</strong> hepatomegalia con bordes redondeados; patrón reticular moteado que alterna <strong>rojo oscuro</strong> (congestión centrolobulillar) con <strong>amarillo/pálido</strong> (degeneración grasa periportal).</li>
+              <li><strong>Cavidades:</strong> <strong>ascitis</strong>, hidrotórax, hidropericardio, <strong>edema subcutáneo</strong> declive (pecho, abdomen ventral, miembros); ingurgitación yugular y mesentérica.</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Micro (hígado = lesión central)</h5>
+            <ul>
+              <li>Distensión severa de la <strong>vena centrolobulillar</strong> y sinusoides repletos de eritrocitos.</li>
+              <li><strong>Atrofia por presión y necrosis</strong> de hepatocitos centrolobulillares (<strong>zona 3</strong>, la más lejana del O₂).</li>
+              <li>Hepatocitos periportales (zona 1) conservados o con cambio graso (vacuolas claras).</li>
+              <li>Crónico: <strong>fibrosis centrolobulillar</strong> (puentes de colágeno entre venas centrales) = "esclerosis / cirrosis cardíaca".</li>
+              <li>Celularidad: <strong>Kupffer</strong> con hemosiderina/lipofuscina + <strong>fibroblastos</strong> en fases crónicas.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <p class="mnemo">🧠 <strong>Memoria:</strong> Izquierda <u>ahoga el PULMÓN</u> (espuma + células de la IC con hemosiderina) · Derecha <u>hincha el CUERPO</u> (hígado nuez moscada + ascitis + necrosis centrolobulillar). La derecha suele ser <u>consecuencia</u> de la izquierda.</p>
+    </section>
+
+    <!-- ============ NEUMONIAS ============ -->
+    <section id="neumonias" class="topic">
+      <h2 class="topic-title">🫁 Neumonías</h2>
+      <p class="topic-key"><strong>Pregunta de oro:</strong> ¿el exudado está en la <strong>LUZ</strong> (bronco) o engruesa la <strong>PARED/tabique</strong> (intersticial)? ¿Distribución <strong>craneoventral</strong> (bronco) o <strong>difusa/multifocal</strong>?</p>
+
+      <h3 class="block-title">Tabla comparativa rápida</h3>
+      <div class="table-scroll">
+      <table class="cmp">
+        <thead>
+          <tr><th>Tipo</th><th>Puerta / etiología</th><th>Distribución macro</th><th>Textura</th><th>Celularidad / micro clave</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-k><strong>1. Bronconeumonía</strong><br><span class="muted">(supurativa / fibrinosa)</span></td>
+            <td><span class="tag aero">Aerógena</span> Bacterias: <em>M. haemolytica, P. multocida, A. pleuropneumoniae, B. bronchiseptica, R. equi</em></td>
+            <td><strong>Craneoventral</strong> (irregular, lobulillar o lobar)</td>
+            <td><strong>Consolidada</strong>: firme (supurativa) / dura-marmórea (fibrinosa)</td>
+            <td><strong>Neutrófilos</strong>, macrófagos, moco y fibrina <strong>llenando la luz</strong> de bronquiolos y alvéolos</td>
+          </tr>
+          <tr>
+            <td data-k><strong>2. Intersticial / Broncointersticial</strong></td>
+            <td><span class="tag hema">Hematógena</span>/<span class="tag aero">Aerógena</span> Virus (Distemper, PRRS), toxinas, hipersensibilidad</td>
+            <td><strong>Difusa</strong> (todo el pulmón; <strong>no colapsa</strong>; marcas costales)</td>
+            <td><strong>Elástica / gomosa</strong>, corte carnoso</td>
+            <td><strong>Neumocitos II</strong> en proliferación, <strong>macrófagos espumosos</strong>, mononucleares en tabique + <strong>membranas hialinas</strong></td>
+          </tr>
+          <tr>
+            <td data-k><strong>3. Embólica</strong></td>
+            <td><span class="tag hema">Hematógena</span> Émbolos sépticos (endocarditis, abscesos hepáticos, tromboflebitis)</td>
+            <td><strong>Multifocal</strong> aleatoria en todos los lóbulos</td>
+            <td><strong>Nodular</strong> (focos firmes pequeños)</td>
+            <td><strong>Neutrófilos</strong> (microabscesos), trombos sépticos y colonias en arteriolas/capilares</td>
+          </tr>
+          <tr>
+            <td data-k><strong>4. Granulomatosa</strong></td>
+            <td><span class="tag aero">Aerógena</span>/<span class="tag hema">Hematógena</span> <em>Mycobacterium</em>, hongos (<em>Blastomyces, Cryptococcus</em>), parásitos, cuerpo extraño</td>
+            <td><strong>Multifocal</strong> (nódulos grandes/pequeños al azar)</td>
+            <td><strong>Nodular</strong> (firme o caseoso al corte)</td>
+            <td><strong>Macrófagos epitelioides</strong>, <strong>células gigantes multinucleadas</strong>, linfocitos y plasmocitos rodeando centro necrótico</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+
+      <!-- Tarjetas por tipo -->
+      <h3 class="block-title">Detalle por tipo</h3>
+
+      <article class="card">
+        <h4>1. Bronconeumonía <span class="pill pill-neu">Neutrófilos</span></h4>
+        <p class="diff">🔎 <strong>Cómo diferenciarla:</strong> única que afecta de forma clásica <strong>lóbulos craneoventrales</strong>. Si hay cambio de color SIN cambio de textura → solo congestión/hemorragia; para ser bronconeumonía debe haber <strong>consolidación</strong>. Empieza en la <strong>unión bronquiolar-alveolar</strong> (vía aerógena).</p>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro</h5>
+            <ul>
+              <li><strong>Supurativa (catarral/purulenta):</strong> consolidación lobulillar irregular craneoventral; rojo oscuro/violeta/grisáceo; firme (como hígado); al presionar sale exudado <strong>mucopurulento</strong>.</li>
+              <li><strong>Fibrinosa:</strong> afectación <strong>lobar</strong>, más severa; dura; edema y distensión de tabiques por fibrina (<strong>marmóreo</strong>); necrosis coagulativa; suele haber <strong>pleuritis fibrinosa</strong> (velos amarillentos).</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Micro</h5>
+            <ul>
+              <li>Luz de bronquiolos/alvéolos llena de <strong>neutrófilos</strong> (vivos y degenerados) + macrófagos, moco, restos.</li>
+              <li><strong>Supurativa:</strong> epitelio bronquiolar suele estar intacto (si hay necrosis epitelial extensa → sospecha virus previo).</li>
+              <li><strong>Fibrinosa:</strong> abundante <strong>fibrina</strong> intraalveolar e interlobulillar, hemorragia, necrosis coagulativa con bandas de leucocitos (<strong>"células en avena"</strong> en <em>M. haemolytica</em>).</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h4>2. Intersticial / Broncointersticial <span class="pill pill-mono">Neumocitos II + mononucleares</span></h4>
+        <p class="diff">🔎 <strong>Cómo diferenciarla:</strong> el exudado <strong>NO llena la luz</strong>, <strong>engruesa la pared</strong>. El pulmón <strong>no colapsa</strong> al abrir el tórax y muestra <strong>marcas costales</strong>. Si el virus daña epitelio bronquiolar + pared alveolar → <strong>broncointersticial</strong>.</p>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro</h5>
+            <ul>
+              <li>Afectación <strong>difusa</strong> de todos los lóbulos.</li>
+              <li>Textura <strong>elástica/gomosa</strong> (pierde esponjosidad), rojo pálido o moteado.</li>
+              <li>Corte <strong>carnoso y seco</strong> (sin pus en bronquios).</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Micro</h5>
+            <ul>
+              <li><strong>Aguda (exudativa):</strong> necrosis de neumocitos I y endotelio, edema rico en proteína, <strong>membranas hialinas</strong> eosinofílicas. En broncointersticial: necrosis del epitelio bronquiolar (ej. cuerpos de inclusión en Distemper).</li>
+              <li><strong>Crónica (proliferativa):</strong> tabiques engrosados por <strong>linfocitos, macrófagos, plasmocitos</strong> + fibrosis.</li>
+              <li>Clave: <strong>hiperplasia de neumocitos II</strong> (cúbicos) + <strong>macrófagos alveolares espumosos</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h4>3. Embólica <span class="pill pill-neu">Neutrófilos</span></h4>
+        <p class="diff">🔎 <strong>Cómo diferenciarla:</strong> distribución <strong>multifocal aleatoria</strong> (no respeta craneoventral); foco <strong>rojo con centro pálido</strong>. Llega por vía <strong>hematógena</strong> (endocarditis derecha, abscesos hepáticos a cava, tromboflebitis yugular).</p>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro</h5>
+            <ul>
+              <li><strong>Multifocal</strong> + <strong>nodular</strong> (nódulos firmes palpables).</li>
+              <li>Clásico: <strong>focos rojos</strong> (hemorragia/hiperemia) con <strong>centros blanco-amarillentos</strong> (purulentos/necróticos). Crónico → abscesos encapsulados.</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Micro</h5>
+            <ul>
+              <li>Oclusión de arteriolas y capilares por <strong>trombos sépticos</strong> y colonias bacterianas.</li>
+              <li>Acúmulos densos de <strong>neutrófilos</strong> (microabscesos) rodeados de hemorragia, edema y <strong>vasculitis</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h4>4. Granulomatosa <span class="pill pill-gran">Epitelioides + gigantes</span></h4>
+        <p class="diff">🔎 <strong>Cómo diferenciarla:</strong> <strong>nódulos</strong> bien definidos (granulomas/piogranulomas), al corte caseosos, calcificados o gelatinosos (criptococosis). Respuesta <strong>crónica</strong> a agentes intracelulares/partículas resistentes.</p>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro</h5>
+            <ul>
+              <li><strong>Multifocal</strong> + <strong>nodular</strong> firme.</li>
+              <li>Granulomas blanco-amarillentos: caseosos/calcificados (TB); piogranulomas grandes (<em>R. equi</em> en potros); multifocales coalescentes (blastomicosis).</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Micro — capas del granuloma</h5>
+            <ul>
+              <li><strong>Centro:</strong> necrosis caseosa / restos + mineralización; aquí pueden verse los agentes (levaduras de <em>Blastomyces</em>, <em>Cryptococcus</em> "pompa de jabón", hifas, bacilos).</li>
+              <li><strong>Zona intermedia:</strong> <strong>macrófagos epitelioides</strong> + <strong>células gigantes multinucleadas</strong> (Langhans / cuerpo extraño); en piogranulomas también neutrófilos.</li>
+              <li><strong>Periferia:</strong> corona de <strong>linfocitos y plasmocitos</strong> + cápsula de <strong>fibroblastos/colágeno</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <p class="mnemo">🧠 <strong>Memoria:</strong> Bronco <u>LLENA la luz</u> (craneoventral) · Intersticial <u>ENGRUESA la pared</u> (difusa, no colapsa) · Embólica <u>multifocal</u> (rojo con centro pálido) · Granulomatosa <u>nódulos</u> (epitelioides + gigantes).</p>
+    </section>
+
+    <!-- ============ GASTRITIS ============ -->
+    <section id="gastritis" class="topic">
+      <h2 class="topic-title">🫄 Gastritis y Gastropatía</h2>
+      <p class="topic-key"><strong>La gran distinción:</strong> <strong>GASTRITIS = CON infiltrado inflamatorio</strong> (leucocitos en la mucosa, se ve en biopsia). <strong>GASTROPATÍA = daño epitelial/vascular SIN inflamación</strong> (o mínima). Primera pregunta: ¿hay leucocitos o no?</p>
+
+      <h3 class="block-title">Tabla comparativa rápida</h3>
+      <div class="table-scroll">
+      <table class="cmp">
+        <thead>
+          <tr><th>Entidad / Tipo</th><th>Causas</th><th>Macro</th><th>Micro / celularidad</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-k><strong>Gastritis</strong><br><span class="muted">(inflamación verdadera)</span></td>
+            <td>Infecciosa (<em>H. pylori</em>, bacterias, virus, parásitos, hongos) o <strong>autoinmune</strong></td>
+            <td>Eritema (difuso/lineal), nodularidad, pliegues engrosados o aplanados, úlceras</td>
+            <td><strong>Infiltrado inflamatorio marcado</strong> en lámina propia, edema, hiperemia, atrofia glandular, fibrosis</td>
+          </tr>
+          <tr>
+            <td data-k><strong>Gastropatía</strong><br><span class="muted">(daño sin inflamación)</span></td>
+            <td>Químico (<strong>AINEs</strong>, alcohol, reflujo biliar, hierro) o físico (<strong>isquemia</strong>, estrés, uremia)</td>
+            <td>Erosiones, úlceras agudas (Curling/Cushing), hemorragias, pliegues engrosados (Menetrier)</td>
+            <td><strong>Inflamación mínima o nula</strong>; necrosis/erosión epitelial, hiperplasia foveolar, congestión y edema</td>
+          </tr>
+          <tr>
+            <td data-k><strong>Gastritis aguda</strong></td>
+            <td>Inicio de <em>H. pylori</em>, virus (CMV, VHS), bacterias (flemonosa), <em>Anisakis</em></td>
+            <td>Mucosa hiperémica, edematosa; exudado catarral, fibrinoso, hemorrágico o necrótico</td>
+            <td>Predominio de <strong>neutrófilos</strong>, edema e hiperemia; inclusiones virales (CMV/VHS)</td>
+          </tr>
+          <tr>
+            <td data-k><strong>Gastritis crónica activa</strong><br><span class="muted">(antral)</span></td>
+            <td><em>Helicobacter pylori</em> (predominio en antro)</td>
+            <td>Mucosa antral eritematosa o nodular; asociada a úlcera duodenal</td>
+            <td>Mixto: <strong>linfocitos y plasmocitos</strong> (cronicidad) + <strong>neutrófilos</strong> (actividad) + folículos linfoides</td>
+          </tr>
+          <tr>
+            <td data-k><strong>Gastritis crónica atrófica</strong><br><span class="muted">(multifocal / autoinmune)</span></td>
+            <td><em>H. pylori</em> de larga evolución (antro y cuerpo) o <strong>autoinmune</strong> (cuerpo y fundus)</td>
+            <td>Aplanamiento de pliegues, vasos submucosos visibles, pseudopólipos</td>
+            <td>Destrucción glandular por <strong>linfocitos T, B y macrófagos</strong>; <strong>metaplasia intestinal</strong> (caliciformes/Paneth)</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h3 class="block-title">Detalle por tipo</h3>
+
+      <article class="card">
+        <h4>Gastritis vs. Gastropatía <span class="pill pill-neu">¿hay leucocitos?</span></h4>
+        <p class="diff">🔎 <strong>Cómo diferenciarlas:</strong> es el concepto estrella del tema.</p>
+        <div class="mm">
+          <div class="macro">
+            <h5>Gastritis (inflamación)</h5>
+            <ul>
+              <li>Requiere obligatoriamente <strong>infiltrado leucocitario</strong> en la mucosa (dx por biopsia).</li>
+              <li>En veterinaria incluye lesiones con necrosis/erosión por agresión severa (urémica, parasitaria).</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Gastropatía (sin inflamación)</h5>
+            <ul>
+              <li>Daño/regeneración de la mucosa con inflamación <strong>mínima o ausente</strong>.</li>
+              <li>Por <strong>ruptura de la barrera mucosa</strong> (AINEs inhiben prostaglandinas → menos moco/bicarbonato) o <strong>menos flujo sanguíneo</strong> (isquemia, shock, uremia).</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h4>Clasificación macroscópica (por exudado y gravedad) <span class="pill pill-neu">Macro</span></h4>
+        <div class="mm">
+          <div class="macro">
+            <h5>Según exudado</h5>
+            <ul>
+              <li><strong>Catarral/superficial:</strong> mucosa hiperémica, edematosa, con <strong>moco espeso</strong> abundante.</li>
+              <li><strong>Fibrinosa:</strong> seudomembranas amarillo-grisáceas adheridas.</li>
+              <li><strong>Hemorrágica:</strong> rojo oscuro con petequias/equimosis y contenido en <strong>"posos de café"</strong>; clásica de la <strong>gastritis urémica</strong> del perro (necrosis fibrinoide arteriolar + mineralización mucosa).</li>
+              <li><strong>Necrótica/flemonosa:</strong> necrosis profunda de pared con pus o gangrena (bacteriana aguda grave).</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Por causas específicas</h5>
+            <ul>
+              <li><strong>Parasitarias:</strong> nódulos, pliegues engrosados, úlceras focales. <em>Gasterophilus</em> (equino), <em>Hyostrongylus rubidus</em> (cerdo), <em>Ollulanus tricuspis</em> (gato), <em>Haemonchus</em> y <em>Ostertagia</em> (rumiantes).</li>
+              <li><strong>Úlcera gastroduodenal:</strong> pérdida focal profunda que expone submucosa/muscular (ácido-pepsina vs defensa mucosa).</li>
+              <li><strong>Crónica atrófica:</strong> adelgazamiento mucoso, desaparecen pliegues, se ven los <strong>vasos submucosos</strong> por transparencia.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h4>Gastritis aguda <span class="pill pill-neu">Neutrófilos</span></h4>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro</h5>
+            <ul><li>Mucosa hiperémica y edematosa; exudado catarral → fibrinoso → hemorrágico → necrótico según gravedad.</li></ul>
+          </div>
+          <div class="micro">
+            <h5>Micro</h5>
+            <ul>
+              <li>Predominio de <strong>neutrófilos</strong> (polimorfonucleares) en lámina propia y epitelio foveolar + edema, congestión capilar, descamación.</li>
+              <li>Víricas (inmunodeprimidos): inclusiones citoplasmáticas (<strong>CMV</strong>) o intranucleares eosinofílicas en "vidrio deslustrado" (<strong>Herpesvirus</strong>).</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h4>Gastritis crónica activa (<em>H. pylori</em>) <span class="pill pill-mono">Linfoplasmocitario + neutrófilos</span></h4>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro</h5>
+            <ul><li>Mucosa antral eritematosa/nodular; se asocia a úlcera duodenal.</li></ul>
+          </div>
+          <div class="micro">
+            <h5>Micro</h5>
+            <ul>
+              <li>Infiltrado crónico denso de <strong>linfocitos y plasmocitos</strong> (+ algunos eosinófilos) = cronicidad.</li>
+              <li>Sumados <strong>neutrófilos</strong> = marcan la <strong>"actividad"</strong>.</li>
+              <li><strong>Folículos linfoides</strong> (base del linfoma MALT); depleción de moco; bacterias curvas en el moco superficial.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h4>Gastritis crónica atrófica (multifocal / autoinmune) <span class="pill pill-mono">Linfocitos T, B + macrófagos</span></h4>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro</h5>
+            <ul><li>Aplanamiento de pliegues, vasos submucosos visibles, pseudopólipos.</li></ul>
+          </div>
+          <div class="micro">
+            <h5>Micro</h5>
+            <ul>
+              <li>Destrucción glandular por <strong>linfocitos T, B y macrófagos</strong>; pérdida de células parietales y principales → <strong>hipo/aclorhidria</strong> + déficit de factor intrínseco y <strong>vitamina B12</strong>.</li>
+              <li>Hiperplasia de <strong>células enterocromafines</strong> (riesgo de tumor neuroendocrino).</li>
+              <li><strong>Metaplasia intestinal:</strong> epitelio gástrico sustituido por intestinal con <strong>células caliciformes</strong>, ribete en cepillo y <strong>células de Paneth</strong> → lesión <strong>preneoplásica</strong> (adenocarcinoma; escalas OLGA/OLGIM).</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h4>Formas especiales de gastritis crónica <span class="pill pill-gran">Según célula dominante</span></h4>
+        <div class="mm">
+          <div class="macro">
+            <h5>Tipos</h5>
+            <ul>
+              <li><strong>Eosinofílica:</strong> infiltrado masivo de <strong>eosinófilos</strong> (descartar parásitos/alergias).</li>
+              <li><strong>Linfocitaria:</strong> <strong>linfocitos intraepiteliales</strong> densos (celiaquía, <em>H. pylori</em>).</li>
+              <li><strong>Granulomatosa:</strong> <strong>granulomas</strong> (epitelioides + células gigantes) en mucosa/submucosa (Crohn, TB, cuerpo extraño, <em>Anisakis</em>).</li>
+              <li><strong>Colágena:</strong> banda gruesa de <strong>colágeno subepitelial</strong> + infiltrado linfoplasmocítico.</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Gastropatía reactiva (química / AINEs / reflujo biliar)</h5>
+            <ul>
+              <li><strong>Hiperplasia foveolar</strong> ("en sacacorchos"), edema de lámina propia.</li>
+              <li>Proliferación de fibras de músculo liso entre glándulas + congestión vascular.</li>
+              <li><strong>Escasos o nulos leucocitos</strong> (clave: es gastropatía, no gastritis).</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <p class="mnemo">🧠 <strong>Memoria:</strong> Gastritis = <u>HAY leucocitos</u> · Gastropatía = <u>NO hay</u> (AINEs/isquemia/uremia). Aguda = <u>neutrófilos</u> · Crónica = <u>linfoplasmocitario</u> (+ neutrófilos = "activa"). Atrófica → metaplasia intestinal = <u>preneoplásica</u>. Urémica del perro = hemorrágica en <u>"posos de café"</u>.</p>
+    </section>
+
+    <!-- ============ DIARREA ============ -->
+    <section id="diarrea" class="topic">
+      <h2 class="topic-title">💩 Mecanismos de la diarrea</h2>
+      <p class="topic-key"><strong>Pregunta de oro:</strong> ¿hay <strong>daño del epitelio</strong> o no? <strong>SIN daño</strong> (vellosidades intactas): osmótica, secretora, hipermotilidad. <strong>CON daño</strong> (atrofia/necrosis): malabsorción e intestino grueso. También: ¿cede con el <strong>ayuno</strong>? Osmótica sí, secretora no.</p>
+
+      <h3 class="block-title">Tabla comparativa rápida</h3>
+      <div class="table-scroll">
+      <table class="cmp">
+        <thead>
+          <tr><th>Mecanismo</th><th>Fisiopatología / causa</th><th>Macro</th><th>Micro / celularidad</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-k><strong>1. Osmótica</strong></td>
+            <td>Solutos no absorbidos retienen agua por osmosis (sobrecarga dietética, déficit enzimático, laxantes). <strong>Cede con ayuno</strong></td>
+            <td>Contenido líquido/acuoso con alimento sin digerir; mucosa normal o leve hiperemia</td>
+            <td><strong>Mínima o nula lesión</strong>; vellosidades intactas, sin infiltrado</td>
+          </tr>
+          <tr>
+            <td data-k><strong>2. Hipersecreción</strong><br><span class="muted">(secretora)</span></td>
+            <td>Enterotoxinas (<em>E. coli</em> LT/ST) → AMPc/GMPc → abren <strong>CFTR</strong> → secretan Cl⁻ y H₂O. <strong>No cede con ayuno</strong></td>
+            <td>Intestino delgado distendido y flácido, líquido acuoso claro/amarillento; congestión leve</td>
+            <td><strong>Vellosidades intactas</strong> (sin necrosis/atrofia); bacterias adheridas al borde en cepillo, poco infiltrado</td>
+          </tr>
+          <tr>
+            <td data-k><strong>3. Malabsorción</strong></td>
+            <td>Daño directo al epitelio absortivo (Rotavirus, Coronavirus, Parvovirus; <em>Coccidia</em>, <em>Giardia</em>, <em>Cryptosporidium</em>)</td>
+            <td>Pared adelgazada o congestionada; contenido con leche/alimento no digerido, esteatorrea</td>
+            <td><strong>Atrofia y fusión de vellosidades</strong>, hiperplasia o necrosis de criptas, infiltrado linfoplasmocítico</td>
+          </tr>
+          <tr>
+            <td data-k><strong>4. Hipermotilidad</strong><br><span class="muted">(tránsito acelerado)</span></td>
+            <td>↑ peristaltismo → menos tiempo de contacto con la mucosa (irritación, estrés, parasimpaticomiméticos)</td>
+            <td>Intestino contraído o con <strong>intususcepción</strong>; contenido fluido</td>
+            <td>Sin lesión epitelial primaria; edema/congestión secundaria si hay inflamación subyacente</td>
+          </tr>
+          <tr>
+            <td data-k><strong>5. Intestino grueso</strong><br><span class="muted">(colitis / tiflitis)</span></td>
+            <td>Falla la reabsorción de agua/electrolitos en colon-ciego o inflamación local (<em>Salmonella</em>, <em>Trichuris</em>, PPC)</td>
+            <td>Mucosa colónica engrosada, hiperémica, con exudado catarral/fibrinoso/hemorrágico o <strong>úlceras en botón</strong> (PPC)</td>
+            <td>Necrosis del epitelio colónico, pérdida de <strong>células caliciformes</strong>, infiltrado de neutrófilos, linfocitos y macrófagos</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h3 class="block-title">Detalle por mecanismo</h3>
+
+      <article class="card">
+        <h4>1. Osmótica <span class="pill pill-mono">Sin lesión · cede con ayuno</span></h4>
+        <p class="diff">🔎 <strong>Cómo diferenciarla:</strong> solutos osmóticamente activos en la luz atraen agua hasta igualar la osmolaridad. La pista clínica estrella: <strong>cede con el ayuno</strong> (si no hay comida, no hay soluto que retenga agua).</p>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro / causas</h5>
+            <ul>
+              <li>Contenido luminal fluido con restos de alimento sin digerir.</li>
+              <li>Causas: sobrealimentación (neonatos), dieta rica en carbohidratos no digeribles, déficit de <strong>lactasa</strong> (borde en cepillo), insuficiencia pancreática exocrina (falta amilasa/lipasa/tripsina).</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Micro</h5>
+            <ul>
+              <li><strong>Sin daño inflamatorio ni necrosis.</strong></li>
+              <li>Vellosidades conservan su altura normal, sin infiltrado leucocitario.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h4>2. Hipersecreción (secretora) <span class="pill pill-mono">Vellosidades intactas · NO cede con ayuno</span></h4>
+        <p class="diff">🔎 <strong>Cómo diferenciarla:</strong> el enterocito pasa de <strong>absorber a secretar</strong> Cl⁻, HCO₃⁻ y agua activamente. <strong>Persiste con el ayuno</strong> (es secreción activa, no depende de comida). Mucosa sana al microscopio.</p>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro + mecanismo</h5>
+            <ul>
+              <li>Asas de delgado distendidas, pálidas o leve hiperemia, llenas de líquido muy fluido y gas.</li>
+              <li><strong>Esquema:</strong> toxina <strong>LT</strong> (termolábil) → adenilato ciclasa → ↑<strong>AMPc</strong>; toxina <strong>ST</strong> (termoestable) → guanilato ciclasa → ↑<strong>GMPc</strong>. Ambas abren <strong>CFTR</strong> → sale Cl⁻ + arrastra Na⁺ y H₂O.</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Micro</h5>
+            <ul>
+              <li>Vellosidades <strong>completamente preservadas</strong> (sin atrofia ni necrosis).</li>
+              <li>Bacilos gramnegativos <strong>adheridos</strong> a las microvellosidades <strong>sin invadir</strong>; mínima inflamación en lámina propia.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h4>3. Malabsorción <span class="pill pill-neu">Atrofia de vellosidades</span></h4>
+        <p class="diff">🔎 <strong>Cómo diferenciarla:</strong> el epitelio no puede digerir ni absorber porque se <strong>destruyen los enterocitos</strong> o se pierde superficie. Aquí SÍ hay lesión. Pista: <strong>dónde pega el virus</strong> define la respuesta de las criptas.</p>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro / causas</h5>
+            <ul>
+              <li>Pared delgada y translúcida (atrofia) o engrosada/congestionada (enteritis fibrinosa, hemorrágica o proliferativa por <em>Lawsonia</em> en cerdos).</li>
+              <li><strong>Virales:</strong> Rotavirus/Coronavirus (destruyen enterocitos del <strong>ápice</strong>); Parvovirus/DVB (destruyen células de las <strong>criptas</strong>).</li>
+              <li><strong>Parásitos:</strong> <em>Eimeria, Isospora, Cryptosporidium, Giardia</em>, helmintos.</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Micro</h5>
+            <ul>
+              <li><strong>Atrofia de vellosidades:</strong> acortamiento, achatamiento y <strong>fusión</strong>; enterocitos altos reemplazados por células cúbicas/escamosas inmaduras.</li>
+              <li><strong>Criptas:</strong> hiperplasia (si el daño es solo apical: Rotavirus/Giardia) o <strong>necrosis y dilatación</strong> con pérdida del compartimento proliferativo (Parvovirus).</li>
+              <li>Celularidad: enterocitos descamados, estadios parasitarios intracelulares (esquizontes/gamontes de coccidios), infiltrado de <strong>linfocitos, plasmocitos, macrófagos</strong> (+ neutrófilos si hay necrosis bacteriana).</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h4>4. Hipermotilidad <span class="pill pill-mono">Secundaria · intususcepción</span></h4>
+        <p class="diff">🔎 <strong>Cómo diferenciarla:</strong> ↑ del peristaltismo acelera el tránsito → no da tiempo a absorber agua. Casi siempre es un mecanismo <strong>secundario</strong> a irritación/parásitos.</p>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro</h5>
+            <ul>
+              <li>Puede predisponer a <strong>intususcepción</strong> (un segmento se mete telescópicamente en el siguiente) → congestión venosa, edema e infarto hemorrágico del asa invaginada.</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Micro</h5>
+            <ul>
+              <li>Sin lesión epitelial primaria propia del mecanismo.</li>
+              <li>Edema/congestión secundarios si hay inflamación de base.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h4>5. Diarrea de intestino grueso (colitis / tiflitis) <span class="pill pill-neu">Pérdida de caliciformes</span></h4>
+        <p class="diff">🔎 <strong>Cómo diferenciarla:</strong> el colon no reabsorbe el agua restante y secreta moco/exudado. Clínica típica: heces de <strong>pequeño volumen</strong>, con <strong>moco</strong> abundante, <strong>sangre fresca</strong> (hematoquecia) y <strong>tenesmo</strong>.</p>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro</h5>
+            <ul>
+              <li>Mucosa de ciego/colon hiperémica, edematosa, engrosada.</li>
+              <li>Exudado según agente: <strong>catarral</strong> · <strong>fibrinoso</strong> (<em>Salmonella</em>) · <strong>hemorrágico</strong> (coccidiosis, <em>Trichuris</em>) · <strong>necrótico con úlceras en botón</strong> (PPC).</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Micro</h5>
+            <ul>
+              <li>Necrosis/erosión del epitelio colónico y criptas.</li>
+              <li><strong>Hiperplasia o depleción de células caliciformes</strong> (según irritación aguda o necrosis severa).</li>
+              <li>Celularidad: <strong>neutrófilos</strong> + fibrina (colitis aguda/fibrinosa) o <strong>linfocitos, plasmocitos, macrófagos, eosinófilos</strong> (crónica/parasitaria).</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <p class="mnemo">🧠 <strong>Memoria:</strong> <u>SIN daño epitelial</u> = osmótica (cede ayuno), secretora (CFTR, no cede), hipermotilidad · <u>CON daño</u> = malabsorción (atrofia de vellosidades) e intestino grueso (pierde caliciformes). Delgado = gran volumen · Grueso = <u>poco volumen + moco + sangre + tenesmo</u>.</p>
+    </section>
+
+    <!-- ============ TEGUMENTARIO ============ -->
+    <section id="tegumentario" class="topic">
+      <h2 class="topic-title">🩹 Tegumentario (piel)</h2>
+      <p class="topic-key"><strong>Truco maestro:</strong> lo que termina en <strong>-osis / -lisis</strong> (acantosis, espongiosis, acantólisis) es <strong>MICRO</strong> (portaobjetos). Lo que se mide con la <strong>regla del 1 cm</strong> (mácula, pápula, vesícula…) es <strong>MACRO</strong> (paciente). <strong>E</strong>rosión = solo <strong>E</strong>pidermis (no cicatriz) · <strong>Ú</strong>lcera = llega a dermis (sí cicatriz).</p>
+
+      <!-- 1. MICRO -->
+      <h3 class="block-title">1. Lesiones microscópicas (histopatología)</h3>
+      <div class="table-scroll">
+      <table class="cmp">
+        <thead><tr><th>Término</th><th>En qué consiste</th><th>Cómo se ve al microscopio</th></tr></thead>
+        <tbody>
+          <tr><td data-k><strong>Acantólisis</strong></td><td>Ruptura de puentes intercelulares (desmosomas) entre queratinocitos</td><td>Células sueltas, redondeadas, "flotando" en vesículas (típico del <strong>pénfigo</strong>)</td></tr>
+          <tr><td data-k><strong>Acantosis</strong></td><td>Engrosamiento del estrato espinoso por hiperplasia</td><td>Epidermis más gruesa, crestas epidérmicas alargadas hacia la dermis</td></tr>
+          <tr><td data-k><strong>Hiperqueratosis</strong></td><td>Engrosamiento del estrato córneo (capa superficial)</td><td>Capa rosa gruesa; <strong>orto</strong>queratósica (sin núcleos) o <strong>para</strong>queratósica (con núcleos retenidos)</td></tr>
+          <tr><td data-k><strong>Disqueratosis</strong></td><td>Queratinización prematura y anormal de células individuales</td><td>Células aisladas muy eosinófilas con núcleo picnótico en capas profundas</td></tr>
+          <tr><td data-k><strong>Espongiosis</strong></td><td>Edema <strong>intercelular</strong> (líquido entre células)</td><td>Espacios blancos entre queratinocitos; epidermis como <strong>"esponja"</strong></td></tr>
+          <tr><td data-k><strong>Edema intracelular</strong></td><td>Líquido <strong>dentro</strong> de la célula</td><td>Células hinchadas, pálidas, núcleo empujado a la orilla</td></tr>
+          <tr><td data-k><strong>Degeneración balonar</strong></td><td>Edema intracelular extremo (infecciones virales)</td><td>Células gigantes, pálidas, redondas, "infladas como globos"</td></tr>
+          <tr><td data-k><strong>Hendiduras (clefts)</strong></td><td>Espacios vacíos en forma de grieta</td><td>Separación lineal limpia en epidermis o en la unión dermo-epidérmica</td></tr>
+          <tr><td data-k><strong>Atrofia epidérmica</strong></td><td>Disminución del espesor de capas vivas</td><td>Epidermis delgada, plana, 1–2 capas de células</td></tr>
+          <tr><td data-k><strong>Apoptosis</strong></td><td>Muerte celular programada individual</td><td>Célula encogida, muy eosinófila, a veces rodeada de linfocitos (<strong>satelitosis</strong>)</td></tr>
+          <tr><td data-k><strong>Quistes de queratina</strong></td><td>Cavidades cerradas en dermis llenas de queratina</td><td>Sacos con epitelio aplanado y láminas concéntricas (como <strong>cebolla</strong>)</td></tr>
+          <tr><td data-k><strong>Perlas de queratina</strong></td><td>Remolinos de células escamosas malignas que hacen queratina</td><td>Espirales concéntricas que se vuelven rojas hacia el centro (<strong>carcinoma escamocelular</strong>)</td></tr>
+          <tr><td data-k><strong>Microabsceso de Munro</strong></td><td>Acúmulo de <strong>neutrófilos</strong> en el estrato córneo</td><td>Bolsillos de neutrófilos muertos en la capa córnea</td></tr>
+          <tr><td data-k><strong>Microabsceso de Pautrier</strong></td><td>Acúmulo de <strong>linfocitos atípicos</strong> en epidermis</td><td>Nidos de linfocitos neoplásicos en estrato espinoso (<strong>linfoma epiteliotrópico</strong>)</td></tr>
+          <tr><td data-k><strong>Incontinencia pigmentaria</strong></td><td>Caída de melanina de la basal hacia la dermis</td><td>Gránulos marrón-negro libres o en macrófagos (<strong>melanófagos</strong>)</td></tr>
+          <tr><td data-k><strong>Folículo en llama</strong></td><td>Queratinización excesiva y anómala del folículo</td><td>Proyecciones de queratina roja irradiando como <strong>llamas</strong> (endocrinopatías)</td></tr>
+          <tr><td data-k><strong>Foliculitis / Furunculosis</strong></td><td>Inflamación del folículo (foliculitis) que lo rompe (furunculosis)</td><td>Infiltrado alrededor/invadiendo el folículo; en furunculosis estalla y libera queratina a la dermis</td></tr>
+          <tr><td data-k><strong>Paniculitis</strong></td><td>Inflamación del tejido adiposo subcutáneo</td><td>Infiltrado (neutrófilos, macrófagos) entre adipocitos de la hipodermis</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <!-- 2. MACRO PRIMARIAS -->
+      <h3 class="block-title">2. Lesiones macroscópicas primarias <span class="muted">(sobre piel sana · regla del 1 cm)</span></h3>
+      <div class="table-scroll">
+      <table class="cmp">
+        <thead><tr><th>Término</th><th>En qué consiste</th><th>Cómo se ve (regla del 1 cm)</th></tr></thead>
+        <tbody>
+          <tr><td data-k><strong>Mácula</strong></td><td>Cambio de color localizado, <strong>plano</strong></td><td>Mancha plana &lt;1 cm (si &gt;1 cm = mancha/parche)</td></tr>
+          <tr><td data-k><strong>Pápula</strong></td><td>Elevación sólida pequeña</td><td>"Granito" sólido palpable &lt;1 cm</td></tr>
+          <tr><td data-k><strong>Placa</strong></td><td>Elevación sólida extensa, plana arriba</td><td>Meseta elevada firme &gt;1 cm (unión de pápulas)</td></tr>
+          <tr><td data-k><strong>Nódulo</strong></td><td>Masa sólida profunda en dermis/subcutis</td><td>Bulto firme redondo &gt;1 cm hacia la profundidad</td></tr>
+          <tr><td data-k><strong>Tumor</strong></td><td>Masa grande neoplásica o inflamatoria</td><td>Crecimiento voluminoso, prominente, profundo</td></tr>
+          <tr><td data-k><strong>Vesícula</strong></td><td>Ampolla pequeña con líquido claro (suero)</td><td>Elevación traslúcida/fluctuante &lt;1 cm</td></tr>
+          <tr><td data-k><strong>Ampolla (bulla)</strong></td><td>Vesícula grande con líquido</td><td>Bolsa con líquido claro/hemorrágico &gt;1 cm</td></tr>
+          <tr><td data-k><strong>Pústula</strong></td><td>Elevación llena de pus</td><td>"Grano" con contenido amarillo/blanco/verdoso</td></tr>
+          <tr><td data-k><strong>Habón (roncha)</strong></td><td>Edema dérmico localizado y transitorio</td><td>Elevación rosada/pálida, blanda, cambia en horas (<strong>urticaria</strong>)</td></tr>
+          <tr><td data-k><strong>Quiste</strong></td><td>Cavidad cerrada con pared epitelial propia</td><td>Bulto fluctuante bien delimitado con sebo/queratina</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <!-- 3. MACRO SECUNDARIAS -->
+      <h3 class="block-title">3. Lesiones macroscópicas secundarias <span class="muted">(evolucionan de otra lesión, rascado, tiempo)</span></h3>
+      <div class="table-scroll">
+      <table class="cmp">
+        <thead><tr><th>Término</th><th>En qué consiste</th><th>Cómo se ve</th></tr></thead>
+        <tbody>
+          <tr><td data-k><strong>Eritema</strong></td><td>Enrojecimiento por vasodilatación</td><td>Zona roja que palidece al presionar</td></tr>
+          <tr><td data-k><strong>Escama</strong></td><td>Acúmulo de células córneas que se desprenden</td><td>Laminillas secas blanquecinas ("caspa")</td></tr>
+          <tr><td data-k><strong>Costra</strong></td><td>Exudado seco (suero/sangre/pus) + células</td><td>Placa dura adherida; amarilla (pus) o roja/negra (sangre)</td></tr>
+          <tr><td data-k><strong>Comedón</strong></td><td>Folículo taponado con sebo y queratina</td><td>Punto negro/tapón dilatado (muy típico de <strong>Cushing</strong>)</td></tr>
+          <tr><td data-k><strong>Erosión</strong></td><td>Pérdida superficial de epidermis (respeta basal)</td><td>Zona húmeda brillante, poco profunda; <strong>SIN cicatriz</strong></td></tr>
+          <tr><td data-k><strong>Úlcera</strong></td><td>Pérdida de toda la epidermis, expone dermis</td><td>Cráter excavado sangrante; <strong>DEJA cicatriz</strong></td></tr>
+          <tr><td data-k><strong>Excoriación</strong></td><td>Pérdida lineal por rascado/mordedura</td><td>Arañazos, líneas rojas por autotrauma (grave en gatos)</td></tr>
+          <tr><td data-k><strong>Fisura</strong></td><td>Grieta lineal profunda en piel engrosada/seca</td><td>Hendidura dolorosa (almohadillas, comisuras)</td></tr>
+          <tr><td data-k><strong>Liquenificación</strong></td><td>Engrosamiento y endurecimiento crónico</td><td>Piel gruesa, rugosa, oscura, pliegues marcados ("<strong>piel de elefante</strong>")</td></tr>
+          <tr><td data-k><strong>Cicatriz</strong></td><td>Tejido fibroso que reemplaza piel destruida</td><td>Zona lisa, pálida, sin pelos ni glándulas</td></tr>
+          <tr><td data-k><strong>Seno / Fístula</strong></td><td>Trayecto tubular que drena exudado</td><td>Orificio por donde sale pus/sangre de un foco profundo</td></tr>
+          <tr><td data-k><strong>Hiperpigmentación</strong></td><td>↑ melanina tras inflamación crónica</td><td>Piel oscurecida (marrón/negra)</td></tr>
+          <tr><td data-k><strong>Hipopigmentación</strong></td><td>↓ o pérdida de melanina</td><td>Piel más pálida/rosada</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <!-- 4. PATRONES ESPECIALES -->
+      <h3 class="block-title">4. Patrones histológicos y términos especiales</h3>
+      <article class="card">
+        <h4>Patrones diagnósticos <span class="pill pill-gran">Nombres propios</span></h4>
+        <div class="mm">
+          <div class="macro">
+            <h5>Patrones inflamatorios</h5>
+            <ul>
+              <li><strong>Dermatitis de interfaz:</strong> inflamación en la frontera epidermis-dermis (<strong>Lupus</strong>).</li>
+              <li><strong>Dermatitis perivascular:</strong> células inflamatorias en "manguitos" alrededor de los vasos.</li>
+              <li><strong>Vasculitis:</strong> inflamación y necrosis de la pared vascular → hemorragias e infartos.</li>
+              <li><strong>Pioderma superficial vs profundo:</strong> superficial = epidermis/folículo superficial; profundo = rompe el folículo e invade dermis/subcutis con fístulas y cicatrices.</li>
+              <li><strong>Intertrigo:</strong> dermatitis por roce/humedad en pliegues (braquicéfalos).</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Congénitos y de pigmento/pelo</h5>
+            <ul>
+              <li><strong>Ictiosis:</strong> hiperqueratosis extrema congénita → "escamas de pez".</li>
+              <li><strong>Epiteliogénesis imperfecta:</strong> nace sin epidermis en zonas (dermis roja expuesta).</li>
+              <li><strong>Epidermólisis bullosa:</strong> fragilidad extrema → el roce mínimo forma ampollas/úlceras.</li>
+              <li><strong>Hipotricosis / Hipertricosis:</strong> falta (hipo) o exceso (hiper) congénito de pelo.</li>
+              <li><strong>Seborrea:</strong> término clínico de descamación excesiva (seca o grasosa).</li>
+              <li><strong>Leucoderma / Leucotriquia:</strong> despigmentación de piel (derma) o pelo (triquia).</li>
+              <li><strong>Acromelanismo:</strong> color del pelaje según temperatura (frío = oscuro en extremos).</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <p class="mnemo">🧠 <strong>Memoria:</strong> <u>-osis / -lisis</u> = MICRO (portaobjetos) · <u>regla del 1 cm</u> = MACRO (paciente). <strong>E</strong>rosión = <strong>E</strong>pidermis (no cicatriz) · <strong>Ú</strong>lcera = dermis (sí cicatriz). Acantólisis = pénfigo · Pautrier = linfoma · Munro = neutrófilos · comedón = Cushing · interfaz = Lupus.</p>
+    </section>
+
+    <!-- ============ RENAL ============ -->
+    <section id="renal" class="topic">
+      <h2 class="topic-title">🩸 Renal — IRA, IRC y Uremia</h2>
+      <p class="topic-key"><strong>La distinción clave es el tamaño:</strong> <strong>IRA → riñón GRANDE, pálido, edematoso</strong> (agudo, reversible, NTA). <strong>IRC → riñón PEQUEÑO, duro, cicatrizal</strong> (terminal, irreversible, fibrosis). Ambas pueden terminar en <strong>uremia</strong> (daño a órganos fuera del riñón).</p>
+
+      <h3 class="block-title">Tabla comparativa rápida</h3>
+      <div class="table-scroll">
+      <table class="cmp">
+        <thead>
+          <tr><th>Característica</th><th>IRA (aguda)</th><th>IRC (crónica)</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-k><strong>Definición / curso</strong></td>
+            <td><strong>Oliguria/anuria</strong> + azotemia de aparición brusca. Potencialmente <strong>reversible</strong></td>
+            <td>Estadio final <strong>irreversible</strong> de enfermedades progresivas (pérdida &gt;75% de nefronas)</td>
+          </tr>
+          <tr>
+            <td data-k><strong>Causas</strong></td>
+            <td>Isquemia (shock, deshidratación, AINEs), nefrotóxicos (aminoglucósidos, etilenglicol, pigmentos, plantas), nefritis aguda (leptospirosis)</td>
+            <td>Glomerulonefritis crónica, nefritis intersticial crónica, pielonefritis crónica, amiloidosis, hidronefrosis, displasia renal</td>
+          </tr>
+          <tr>
+            <td data-k><strong>Macro</strong></td>
+            <td>Riñones <strong>AUMENTADOS</strong>, pálidos, edematosos; cápsula tensa que se desprende fácil; corteza húmeda y brillante</td>
+            <td>Riñones <strong>DISMINUIDOS</strong>, pálidos, firmes/duros, superficie irregular/nodular o cicatrizal; cápsula adherida</td>
+          </tr>
+          <tr>
+            <td data-k><strong>Micro / celularidad</strong></td>
+            <td><strong>Necrosis tubular aguda (NTA)</strong>: epitelio necrótico, descamación, cilindros intraluminales, regeneración</td>
+            <td><strong>Fibrosis intersticial difusa</strong>, atrofia tubular, esclerosis glomerular, infiltrado crónico (<strong>linfocitos, plasmocitos, macrófagos</strong>)</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h3 class="block-title">Detalle por tipo</h3>
+
+      <article class="card">
+        <h4>Insuficiencia Renal Aguda (IRA) <span class="pill pill-neu">Necrosis tubular aguda</span></h4>
+        <p class="diff">🔎 <strong>Cómo diferenciarla:</strong> caída súbita de la filtración glomerular → <strong>azotemia</strong> + <strong>oliguria/anuria</strong>. Riñón GRANDE y pálido. La <strong>membrana basal queda intacta</strong> → por eso puede regenerar (reversible).</p>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro</h5>
+            <ul>
+              <li><strong>Nefromegalia:</strong> riñones tumefactos y pálidos por edema intersticial y tubular.</li>
+              <li>Al corte: corteza abombada, pálida o con estrías rojizas en la unión corticomedular.</li>
+              <li>Necrosis cortical/infartos: áreas pálidas o rojas bien delimitadas.</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Micro</h5>
+            <ul>
+              <li><strong>Lesión tubular:</strong> tumefacción (degeneración hidrópica), pérdida del <strong>borde en cepillo</strong> del túbulo proximal, picnosis/cariólisis, <strong>descamación de células necróticas</strong> a la luz, dejando la <strong>membrana basal desnuda pero intacta</strong>.</li>
+              <li><strong>Cilindros</strong> intraluminales: hialinos (proteína), granulosos (detritos) o pigmentarios (hemoglobina/mioglobina).</li>
+              <li>Si es infecciosa: <strong>neutrófilos</strong> (nefritis supurativa/embólica, pielonefritis aguda); en leptospirosis, espiroquetas + infiltrado mixto.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="mnemo" style="margin-top:10px">🧠 Causas de NTA: <strong>isquemia</strong> (AINEs inhiben PGE₂ → necrosis medular) + <strong>nefrotóxicos</strong> (exógenos: etilenglicol, aminoglucósidos, metales; endógenos: hemoglobina, mioglobina, bilis).</p>
+      </article>
+
+      <article class="card">
+        <h4>Insuficiencia Renal Crónica (IRC) <span class="pill pill-mono">Fibrosis + linfoplasmocitario</span></h4>
+        <p class="diff">🔎 <strong>Cómo diferenciarla:</strong> "riñón en fase terminal" tras destrucción progresiva e <strong>irreversible</strong> de las nefronas. Riñón PEQUEÑO y duro. Da igual si empezó glomerular, tubular, intersticial o vascular: termina igual (fibrosis).</p>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro</h5>
+            <ul>
+              <li>Riñones <strong>atrofiados</strong>, pálidos, muy firmes/duros por reemplazo fibroso.</li>
+              <li>Superficie granular/nodular o con cicatrices deprimidas.</li>
+              <li><strong>Cápsula adherida</strong>: al retirarla <strong>desgarra la corteza</strong>.</li>
+              <li>Corteza adelgazada, se pierde la demarcación corticomedular, pequeños quistes de retención.</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Micro</h5>
+            <ul>
+              <li><strong>Intersticio:</strong> <strong>fibrosis difusa</strong> (fibroblastos + colágeno) + infiltrado crónico no supurativo: <strong>linfocitos, plasmocitos y macrófagos</strong>.</li>
+              <li><strong>Glomérulos:</strong> <strong>glomeruloesclerosis</strong> (ovillos colapsados/hialinizados), fibrosis de la cápsula de Bowman, remanentes hipertrofiados por hiperfiltración.</li>
+              <li><strong>Túbulos:</strong> atrofia severa + túbulos dilatados con cilindros coloidales eosinofílicos = <strong>"tiroidización"</strong> del parénquima.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h4>Lesiones extrarrenales de la Uremia <span class="pill pill-gran">Complicación sistémica</span></h4>
+        <p class="diff">🔎 <strong>Clave:</strong> aparece en IRA o IRC cuando las toxinas urémicas intoxican todo el cuerpo. Mecanismo repetido: <strong>necrosis fibrinoide arteriolar + mineralización</strong>.</p>
+        <div class="mm">
+          <div class="macro">
+            <h5>Dónde golpea</h5>
+            <ul>
+              <li><strong>Digestivo:</strong> estomatitis y gastritis urémica = úlceras/necrosis hemorrágica en lengua, encías y mucosa gástrica (ureasa → <strong>amoníaco</strong> cáustico).</li>
+              <li><strong>Cardiovascular/serosas:</strong> <strong>pericarditis fibrinosa</strong>, endocarditis ulcerativa/mineralizada (aurícula izq, perros), mineralización de íntima aórtica.</li>
+              <li><strong>Pulmón:</strong> <strong>neumonitis urémica</strong> (edema + mineralización de tabiques + exudado fibrinoso).</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Hueso, endocrino y sangre</h5>
+            <ul>
+              <li><strong>Hiperparatiroidismo secundario renal:</strong> retención de fósforo + hipocalcemia → hiperplasia de paratiroides → <strong>osteodistrofia fibrosa</strong> ("mandíbula de goma") + <strong>mineralización metastásica</strong> (pleura "en escalera", estómago, riñón).</li>
+              <li><strong>Sangre:</strong> <strong>anemia hipoplásica no regenerativa</strong> por falta de eritropoyetina + menor vida del eritrocito.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <p class="mnemo">🧠 <strong>Memoria:</strong> IRA = riñón <u>GRANDE</u>, pálido, <u>NTA</u> con membrana basal intacta (puede regenerar) · IRC = riñón <u>PEQUEÑO</u>, duro, <u>fibrosis</u> + "tiroidización" (irreversible). Uremia = todo sale de <u>necrosis fibrinoide + mineralización</u>; anemia renal = <u>no regenerativa</u> (falta EPO).</p>
+    </section>
+
+    <p class="no-results" id="noResults" hidden>Sin resultados para tu búsqueda.</p>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
