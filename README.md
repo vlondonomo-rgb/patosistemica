@@ -13,7 +13,7 @@ También puedes verlo en línea con **GitHub Pages** (Settings → Pages → ram
 
 ## Temas
 
-- ❤️ Insuficiencias cardíacas (ICCI / ICCD) — *pendiente de contenido*
+- ❤️ **Insuficiencias cardíacas (ICCI / ICCD)** — ✅ listo
 - 🫁 **Neumonías** — ✅ listo (4 tipos: bronco, intersticial, embólica, granulomatosa)
 - 🫄 Gastritis — *pendiente*
 - 💩 Mecanismos de la diarrea — *pendiente*
