@@ -18,7 +18,7 @@ También puedes verlo en línea con **GitHub Pages** (Settings → Pages → ram
 - 🫄 **Gastritis y gastropatía** — ✅ listo
 - 💩 Mecanismos de la diarrea — *pendiente*
 - 🩹 Tegumentario (piel) — *pendiente*
-- 🩸 Renal (IRA / IRC) — *pendiente*
+- 🩸 **Renal (IRA / IRC / Uremia)** — ✅ listo
 
 ## Cómo usarlo
 
