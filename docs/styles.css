@@ -74,6 +74,13 @@ table.cmp tr:hover td[data-k]{background:var(--rojo-cl);}
 
 .mnemo{background:var(--verde-cl);border-left:4px solid var(--verde);padding:10px 14px;border-radius:0 8px 8px 0;font-size:.9rem;margin-top:16px;}
 
+/* Caja "lo que dijo la profe la vez pasada" */
+.profe{background:#fff6e5;border:1px solid #f0d089;border-left:4px solid var(--mostaza);border-radius:0 10px 10px 0;padding:12px 16px;margin:16px 0;font-size:.9rem;}
+.profe h5{margin:0 0 8px;color:var(--mostaza);font-size:.95rem;display:flex;align-items:center;gap:7px;}
+.profe ul{margin:0;padding-left:18px;}
+.profe li{margin-bottom:5px;}
+.profe .key{background:#fde8c4;padding:0 4px;border-radius:3px;font-weight:600;}
+
 /* Búsqueda */
 .hide{display:none !important;}
 mark{background:#ffe58a;padding:0 2px;border-radius:3px;}
