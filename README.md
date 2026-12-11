@@ -15,7 +15,7 @@ También puedes verlo en línea con **GitHub Pages** (Settings → Pages → ram
 
 - ❤️ **Insuficiencias cardíacas (ICCI / ICCD)** — ✅ listo
 - 🫁 **Neumonías** — ✅ listo (4 tipos: bronco, intersticial, embólica, granulomatosa)
-- 🫄 Gastritis — *pendiente*
+- 🫄 **Gastritis y gastropatía** — ✅ listo
 - 💩 Mecanismos de la diarrea — *pendiente*
 - 🩹 Tegumentario (piel) — *pendiente*
 - 🩸 Renal (IRA / IRC) — *pendiente*
