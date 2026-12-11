@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal de Lesiones · Patología Veterinaria</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menuToggle" class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+  <h1>🩺 Portal de Lesiones <span>Macro &amp; Micro</span></h1>
+  <div class="search-wrap">
+    <input id="search" type="search" placeholder="Buscar lesión, órgano, agente…" autocomplete="off">
+  </div>
+</header>
+
+<div class="layout">
+  <!-- MENÚ LATERAL -->
+  <nav id="sidebar" class="sidebar">
+    <p class="nav-title">Temas del parcial</p>
+    <a href="#cardiaco" class="nav-link">❤️ Insuficiencias cardíacas</a>
+    <a href="#neumonias" class="nav-link">🫁 Neumonías</a>
+    <a href="#gastritis" class="nav-link">🫄 Gastritis</a>
+    <a href="#diarrea" class="nav-link">💩 Mecanismos de la diarrea</a>
+    <a href="#tegumentario" class="nav-link">🩹 Tegumentario (piel)</a>
+    <a href="#renal" class="nav-link">🩸 Renal (IRA / IRC)</a>
+    <p class="nav-foot">Fuente: clases + Zachary. Uso de estudio.</p>
+  </nav>
+
+  <!-- CONTENIDO -->
+  <main class="content">
+
+    <!-- ============ CARDIACO ============ -->
+    <section id="cardiaco" class="topic">
+      <h2 class="topic-title">❤️ Insuficiencias cardíacas (ICCI / ICCD)</h2>
+      <div class="pending">
+        <p><strong>Pendiente de contenido.</strong> Mándame las diapos de este tema y lo lleno con el mismo estilo (tabla comparativa + macro/micro + cómo diferenciarlas).</p>
+      </div>
+    </section>
+
+    <!-- ============ NEUMONIAS ============ -->
+    <section id="neumonias" class="topic">
+      <h2 class="topic-title">🫁 Neumonías</h2>
+      <p class="topic-key"><strong>Pregunta de oro:</strong> ¿el exudado está en la <strong>LUZ</strong> (bronco) o engruesa la <strong>PARED/tabique</strong> (intersticial)? ¿Distribución <strong>craneoventral</strong> (bronco) o <strong>difusa/multifocal</strong>?</p>
+
+      <h3 class="block-title">Tabla comparativa rápida</h3>
+      <div class="table-scroll">
+      <table class="cmp">
+        <thead>
+          <tr><th>Tipo</th><th>Puerta / etiología</th><th>Distribución macro</th><th>Textura</th><th>Celularidad / micro clave</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-k><strong>1. Bronconeumonía</strong><br><span class="muted">(supurativa / fibrinosa)</span></td>
+            <td><span class="tag aero">Aerógena</span> Bacterias: <em>M. haemolytica, P. multocida, A. pleuropneumoniae, B. bronchiseptica, R. equi</em></td>
+            <td><strong>Craneoventral</strong> (irregular, lobulillar o lobar)</td>
+            <td><strong>Consolidada</strong>: firme (supurativa) / dura-marmórea (fibrinosa)</td>
+            <td><strong>Neutrófilos</strong>, macrófagos, moco y fibrina <strong>llenando la luz</strong> de bronquiolos y alvéolos</td>
+          </tr>
+          <tr>
+            <td data-k><strong>2. Intersticial / Broncointersticial</strong></td>
+            <td><span class="tag hema">Hematógena</span>/<span class="tag aero">Aerógena</span> Virus (Distemper, PRRS), toxinas, hipersensibilidad</td>
+            <td><strong>Difusa</strong> (todo el pulmón; <strong>no colapsa</strong>; marcas costales)</td>
+            <td><strong>Elástica / gomosa</strong>, corte carnoso</td>
+            <td><strong>Neumocitos II</strong> en proliferación, <strong>macrófagos espumosos</strong>, mononucleares en tabique + <strong>membranas hialinas</strong></td>
+          </tr>
+          <tr>
+            <td data-k><strong>3. Embólica</strong></td>
+            <td><span class="tag hema">Hematógena</span> Émbolos sépticos (endocarditis, abscesos hepáticos, tromboflebitis)</td>
+            <td><strong>Multifocal</strong> aleatoria en todos los lóbulos</td>
+            <td><strong>Nodular</strong> (focos firmes pequeños)</td>
+            <td><strong>Neutrófilos</strong> (microabscesos), trombos sépticos y colonias en arteriolas/capilares</td>
+          </tr>
+          <tr>
+            <td data-k><strong>4. Granulomatosa</strong></td>
+            <td><span class="tag aero">Aerógena</span>/<span class="tag hema">Hematógena</span> <em>Mycobacterium</em>, hongos (<em>Blastomyces, Cryptococcus</em>), parásitos, cuerpo extraño</td>
+            <td><strong>Multifocal</strong> (nódulos grandes/pequeños al azar)</td>
+            <td><strong>Nodular</strong> (firme o caseoso al corte)</td>
+            <td><strong>Macrófagos epitelioides</strong>, <strong>células gigantes multinucleadas</strong>, linfocitos y plasmocitos rodeando centro necrótico</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+
+      <!-- Tarjetas por tipo -->
+      <h3 class="block-title">Detalle por tipo</h3>
+
+      <article class="card">
+        <h4>1. Bronconeumonía <span class="pill pill-neu">Neutrófilos</span></h4>
+        <p class="diff">🔎 <strong>Cómo diferenciarla:</strong> única que afecta de forma clásica <strong>lóbulos craneoventrales</strong>. Si hay cambio de color SIN cambio de textura → solo congestión/hemorragia; para ser bronconeumonía debe haber <strong>consolidación</strong>. Empieza en la <strong>unión bronquiolar-alveolar</strong> (vía aerógena).</p>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro</h5>
+            <ul>
+              <li><strong>Supurativa (catarral/purulenta):</strong> consolidación lobulillar irregular craneoventral; rojo oscuro/violeta/grisáceo; firme (como hígado); al presionar sale exudado <strong>mucopurulento</strong>.</li>
+              <li><strong>Fibrinosa:</strong> afectación <strong>lobar</strong>, más severa; dura; edema y distensión de tabiques por fibrina (<strong>marmóreo</strong>); necrosis coagulativa; suele haber <strong>pleuritis fibrinosa</strong> (velos amarillentos).</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Micro</h5>
+            <ul>
+              <li>Luz de bronquiolos/alvéolos llena de <strong>neutrófilos</strong> (vivos y degenerados) + macrófagos, moco, restos.</li>
+              <li><strong>Supurativa:</strong> epitelio bronquiolar suele estar intacto (si hay necrosis epitelial extensa → sospecha virus previo).</li>
+              <li><strong>Fibrinosa:</strong> abundante <strong>fibrina</strong> intraalveolar e interlobulillar, hemorragia, necrosis coagulativa con bandas de leucocitos (<strong>"células en avena"</strong> en <em>M. haemolytica</em>).</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h4>2. Intersticial / Broncointersticial <span class="pill pill-mono">Neumocitos II + mononucleares</span></h4>
+        <p class="diff">🔎 <strong>Cómo diferenciarla:</strong> el exudado <strong>NO llena la luz</strong>, <strong>engruesa la pared</strong>. El pulmón <strong>no colapsa</strong> al abrir el tórax y muestra <strong>marcas costales</strong>. Si el virus daña epitelio bronquiolar + pared alveolar → <strong>broncointersticial</strong>.</p>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro</h5>
+            <ul>
+              <li>Afectación <strong>difusa</strong> de todos los lóbulos.</li>
+              <li>Textura <strong>elástica/gomosa</strong> (pierde esponjosidad), rojo pálido o moteado.</li>
+              <li>Corte <strong>carnoso y seco</strong> (sin pus en bronquios).</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Micro</h5>
+            <ul>
+              <li><strong>Aguda (exudativa):</strong> necrosis de neumocitos I y endotelio, edema rico en proteína, <strong>membranas hialinas</strong> eosinofílicas. En broncointersticial: necrosis del epitelio bronquiolar (ej. cuerpos de inclusión en Distemper).</li>
+              <li><strong>Crónica (proliferativa):</strong> tabiques engrosados por <strong>linfocitos, macrófagos, plasmocitos</strong> + fibrosis.</li>
+              <li>Clave: <strong>hiperplasia de neumocitos II</strong> (cúbicos) + <strong>macrófagos alveolares espumosos</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h4>3. Embólica <span class="pill pill-neu">Neutrófilos</span></h4>
+        <p class="diff">🔎 <strong>Cómo diferenciarla:</strong> distribución <strong>multifocal aleatoria</strong> (no respeta craneoventral); foco <strong>rojo con centro pálido</strong>. Llega por vía <strong>hematógena</strong> (endocarditis derecha, abscesos hepáticos a cava, tromboflebitis yugular).</p>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro</h5>
+            <ul>
+              <li><strong>Multifocal</strong> + <strong>nodular</strong> (nódulos firmes palpables).</li>
+              <li>Clásico: <strong>focos rojos</strong> (hemorragia/hiperemia) con <strong>centros blanco-amarillentos</strong> (purulentos/necróticos). Crónico → abscesos encapsulados.</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Micro</h5>
+            <ul>
+              <li>Oclusión de arteriolas y capilares por <strong>trombos sépticos</strong> y colonias bacterianas.</li>
+              <li>Acúmulos densos de <strong>neutrófilos</strong> (microabscesos) rodeados de hemorragia, edema y <strong>vasculitis</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h4>4. Granulomatosa <span class="pill pill-gran">Epitelioides + gigantes</span></h4>
+        <p class="diff">🔎 <strong>Cómo diferenciarla:</strong> <strong>nódulos</strong> bien definidos (granulomas/piogranulomas), al corte caseosos, calcificados o gelatinosos (criptococosis). Respuesta <strong>crónica</strong> a agentes intracelulares/partículas resistentes.</p>
+        <div class="mm">
+          <div class="macro">
+            <h5>Macro</h5>
+            <ul>
+              <li><strong>Multifocal</strong> + <strong>nodular</strong> firme.</li>
+              <li>Granulomas blanco-amarillentos: caseosos/calcificados (TB); piogranulomas grandes (<em>R. equi</em> en potros); multifocales coalescentes (blastomicosis).</li>
+            </ul>
+          </div>
+          <div class="micro">
+            <h5>Micro — capas del granuloma</h5>
+            <ul>
+              <li><strong>Centro:</strong> necrosis caseosa / restos + mineralización; aquí pueden verse los agentes (levaduras de <em>Blastomyces</em>, <em>Cryptococcus</em> "pompa de jabón", hifas, bacilos).</li>
+              <li><strong>Zona intermedia:</strong> <strong>macrófagos epitelioides</strong> + <strong>células gigantes multinucleadas</strong> (Langhans / cuerpo extraño); en piogranulomas también neutrófilos.</li>
+              <li><strong>Periferia:</strong> corona de <strong>linfocitos y plasmocitos</strong> + cápsula de <strong>fibroblastos/colágeno</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <p class="mnemo">🧠 <strong>Memoria:</strong> Bronco <u>LLENA la luz</u> (craneoventral) · Intersticial <u>ENGRUESA la pared</u> (difusa, no colapsa) · Embólica <u>multifocal</u> (rojo con centro pálido) · Granulomatosa <u>nódulos</u> (epitelioides + gigantes).</p>
+    </section>
+
+    <!-- ============ GASTRITIS ============ -->
+    <section id="gastritis" class="topic">
+      <h2 class="topic-title">🫄 Gastritis</h2>
+      <div class="pending">
+        <p><strong>Pendiente de contenido.</strong> Mándame las diapos de gastritis y la armo igual que neumonías.</p>
+      </div>
+    </section>
+
+    <!-- ============ DIARREA ============ -->
+    <section id="diarrea" class="topic">
+      <h2 class="topic-title">💩 Mecanismos de la diarrea</h2>
+      <div class="pending">
+        <p><strong>Pendiente de contenido.</strong> Mándame las diapos de los mecanismos de la diarrea (osmótica, secretora, etc.) y la lleno.</p>
+      </div>
+    </section>
+
+    <!-- ============ TEGUMENTARIO ============ -->
+    <section id="tegumentario" class="topic">
+      <h2 class="topic-title">🩹 Tegumentario (piel)</h2>
+      <div class="pending">
+        <p><strong>Pendiente de contenido.</strong> Mándame las diapos de piel y la armo con sus lesiones macro/micro.</p>
+      </div>
+    </section>
+
+    <!-- ============ RENAL ============ -->
+    <section id="renal" class="topic">
+      <h2 class="topic-title">🩸 Renal — IRA e IRC</h2>
+      <div class="pending">
+        <p><strong>Pendiente de contenido.</strong> Tengo material base de tus apuntes de renal; dime si quieres que lo vuelque aquí o esperamos tus diapos de IRA/IRC.</p>
+      </div>
+    </section>
+
+    <p class="no-results" id="noResults" hidden>Sin resultados para tu búsqueda.</p>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
