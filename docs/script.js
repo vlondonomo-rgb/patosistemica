@@ -80,3 +80,20 @@ search.addEventListener('input', () => {
 
   noResults.hidden = anyVisible;
 });
+
+
+// ---- Acordeón: abrir / cerrar todo ----
+const accDetails = () => document.querySelectorAll('#acordeon details.acc');
+const openAllBtn = document.getElementById('accOpenAll');
+const closeAllBtn = document.getElementById('accCloseAll');
+if (openAllBtn) openAllBtn.addEventListener('click', () => accDetails().forEach(d => d.open = true));
+if (closeAllBtn) closeAllBtn.addEventListener('click', () => accDetails().forEach(d => d.open = false));
+
+// Al buscar, abre los <details> del acordeón que contengan el texto; al limpiar, los cierra
+search.addEventListener('input', () => {
+  const q = normalize(search.value.trim());
+  accDetails().forEach(d => {
+    if (!q){ d.open = false; return; }
+    d.open = normalize(d.textContent).includes(q);
+  });
+});

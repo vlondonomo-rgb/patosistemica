@@ -25,3 +25,4 @@ También puedes verlo en línea con **GitHub Pages** (Settings → Pages → ram
 - Menú lateral para saltar entre temas.
 - **Buscador** arriba: filtra tarjetas y filas por lesión, órgano o agente.
 - Cada tema: tabla comparativa rápida + tarjetas con **Macro** (rojo) vs **Micro** (azul) y "cómo diferenciarla".
+- **📖 Acordeón de vista rápida:** todas las lesiones por sistema, en una línea cada una (modo chuleta). Botones *Abrir todo* / *Cerrar todo*.
